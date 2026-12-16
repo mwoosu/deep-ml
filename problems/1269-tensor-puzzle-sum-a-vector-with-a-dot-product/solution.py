@@ -3,6 +3,6 @@ import numpy as np
 def vector_sum(a: np.ndarray):
     """Sum elements of 1-D array a without np.sum / loops."""
     t = len(a)
-    tmp = [1.0 for _ in range(t)]
+    tmp = np.arange(t)*0 + 1.0
 
     return a@tmp
