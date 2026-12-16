@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:42:53.586Z",
+  "generated_at": "2026-12-16T02:43:41.364Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -281,9 +281,9 @@
       "url": "https://www.deep-ml.com/problems/1271",
       "path": "problems/1271-tensor-puzzle-extract-the-diagonal",
       "first_solved_at": "2026-12-16T02:41:56.206Z",
-      "last_pushed_at": "2026-12-16T02:42:52.797Z",
+      "last_pushed_at": "2026-12-16T02:43:39.528Z",
       "language": "python",
-      "lines": 8
+      "lines": 9
     }
   }
 }
