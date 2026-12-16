@@ -6,4 +6,3 @@ def ones(n: int) -> np.ndarray:
     for _ in range(n):
         result.append(1.0)
     return result
-    
